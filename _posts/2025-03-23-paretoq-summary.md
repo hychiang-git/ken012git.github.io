@@ -7,12 +7,6 @@ tags: ml paper llm quantization
 comments: true
 ---
 
-<style>  
-li {  
-    font-size: 1.1rem; /* Adjust as needed */  
-}  
-</style>  
-
 # [ParetoQ: Scaling Laws in Extremely Low-bit LLM Quantization](https://arxiv.org/abs/2502.02631)  
 > [TL;DR]  
 > The paper introduces ParetoQ, a unified framework that compares LLM quantization across 1-bit, 1.58-bit, 2-bit, 3-bit, and 4-bit settings. It discovers a key transition between 2-bit and 3-bit quantization, where models retain their original representations at 3-bit and higher, but undergo substantial changes at lower bit widths. ParetoQ shows that 2-bit quantization is a strong alternative to 4-bit due to its superior efficiency-accuracy trade-offs.

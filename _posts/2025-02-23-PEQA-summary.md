@@ -7,12 +7,6 @@ tags: ml paper llm quantization finetuning
 comments: true
 ---
 
-<style>  
-li {  
-    font-size: 1.1rem; /* Adjust as needed */  
-}  
-</style>  
-
 # [Memory-Efficient Fine-Tuning of Compressed Large Language Models via sub-4-bit Integer Quantization](https://arxiv.org/abs/2305.14152)  
 > [TL;DR]  
 > PEQA is a novel fine-tuning approach that integrates Parameter-Efficient Fine-Tuning (PEFT) with *weight-only* quantized LLMs by updating only the quantization scales, preserving low-bit integer weight matrices. This results in huge memory savings, seamless task adaptation, and inference acceleration.

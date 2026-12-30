@@ -6,12 +6,6 @@ description: "HALO: Hadamard-Assisted Lower-Precision Optimization for LLMs"
 tags: ml paper llm quantization training
 comments: true
 ---
-<style>
-li {
-    font-size: 1.1rem; /* Adjust as needed */
-}
-</style>
-
 # [HALO: Hadamard-Assisted Lower-Precision Optimization for LLMs](https://arxiv.org/abs/2501.02625)
 > [TL;DR] 
 > The paper proposes a quantized fine-tuning framework that exploits low bit-width matrix multiplication hardware units by performing quantization online for the inputs, weights, outputs, and their gradients with Hadamard transforms.

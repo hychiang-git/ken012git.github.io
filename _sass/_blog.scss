@@ -1,0 +1,239 @@
+// Long-form typography follows Atlassian's published type scale and spacing.
+// Scoped to the post layout; other pages keep their existing theme styles.
+@font-face {
+  font-family: "Inter Blog";
+  src: url($blog-font-url) format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+.post.blog-post {
+  max-width: 47.5rem;
+  margin-right: auto;
+  margin-left: auto;
+  font-family: "Inter Blog", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+
+  .post-header {
+    margin-bottom: 2rem;
+  }
+
+  .post-title {
+    margin: 0 0 1rem;
+    font-family: inherit;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.125;
+    letter-spacing: -0.02em;
+    text-align: left;
+    overflow-wrap: break-word;
+  }
+
+  .post-meta,
+  .post-tags {
+    font-size: 0.875rem;
+    line-height: 1.5;
+  }
+
+  .post-tags {
+    margin-bottom: 0;
+    padding: 0.5rem 0 0;
+    line-height: 1.75;
+  }
+
+  .post-content {
+    overflow-wrap: break-word;
+
+    p {
+      margin: 0 0 1rem;
+      font-size: inherit;
+      line-height: inherit;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: inherit;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    h1 {
+      margin: 2rem 0 0.75rem;
+      font-size: 1.75rem;
+      line-height: 1.285714;
+    }
+
+    h2 {
+      margin: 2rem 0 0.75rem;
+      font-size: 1.5rem;
+      line-height: 1.166667;
+    }
+
+    h3 {
+      margin: 1.5rem 0 0.5rem;
+      font-size: 1.25rem;
+      line-height: 1.2;
+    }
+
+    h4, h5, h6 {
+      margin: 1.5rem 0 0.5rem;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+
+    ul, ol {
+      margin: 0 0 1rem;
+      padding-left: 1.5rem;
+      font-size: inherit;
+      line-height: inherit;
+    }
+
+    li {
+      margin: 0.375rem 0;
+      font-size: inherit;
+      line-height: inherit;
+    }
+
+    li > p {
+      margin-bottom: 0.5rem;
+    }
+
+    li > ul, li > ol {
+      margin-top: 0.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    strong, b {
+      font-weight: 600;
+    }
+
+    blockquote {
+      margin: 1.5rem 0;
+      padding: 1rem 1.25rem;
+      border-left: 3px solid var(--global-theme-color);
+      background: var(--global-code-bg-color);
+      font-size: inherit;
+      line-height: inherit;
+
+      > :last-child {
+        margin-bottom: 0;
+      }
+    }
+
+    .blog-toc {
+      margin: 1.5rem 0;
+      padding: 1rem 1.25rem;
+      border: 1px solid var(--global-divider-color);
+      border-radius: 0.375rem;
+      background: var(--global-code-bg-color);
+
+      summary {
+        font-size: inherit;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      &[open] summary {
+        margin-bottom: 0.75rem;
+      }
+
+      > :last-child {
+        margin-bottom: 0;
+      }
+    }
+
+    figure {
+      margin: 1.5rem 0;
+    }
+
+    figure img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .caption {
+      margin: 0.75rem 0 0;
+      font-size: 0.875rem;
+      line-height: 1.5;
+    }
+
+    mjx-container[display="true"] {
+      // Numbered MathJax equations can set an inline minimum width.
+      min-width: 0 !important;
+      max-width: 100%;
+      margin: 1.5rem 0 !important;
+      padding: 0.25rem 0;
+      overflow-x: auto;
+      overflow-y: hidden;
+    }
+
+    .table-responsive {
+      margin: 1.5rem 0;
+
+      > table {
+        margin: 0;
+      }
+    }
+
+    pre {
+      margin: 1.5rem 0;
+      line-height: 1.5;
+    }
+
+    hr {
+      margin: 2rem 0;
+    }
+  }
+
+  table {
+    width: 100%;
+    margin: 1.5rem 0;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+
+    th, td {
+      padding: 0.75rem 1rem;
+      border-bottom: 1px solid var(--global-divider-color);
+      font-size: inherit;
+      vertical-align: middle;
+    }
+
+    td {
+      font-weight: 400;
+    }
+
+    th {
+      background: var(--global-code-bg-color);
+      font-weight: 600;
+    }
+  }
+}
+
+@media (max-width: 575.98px) {
+  .post.blog-post {
+    .post-title {
+      font-size: 1.75rem;
+      line-height: 1.25;
+    }
+
+    .post-content blockquote {
+      padding: 0.75rem 1rem;
+    }
+
+    .post-content mjx-container:not([display="true"]) {
+      display: inline-block;
+      min-width: 0 !important;
+      max-width: 100%;
+      overflow-x: auto;
+      overflow-y: hidden;
+    }
+
+    table th, table td {
+      padding: 0.625rem 0.75rem;
+    }
+  }
+}
