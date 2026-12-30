@@ -131,7 +131,7 @@ pagination:
   enabled: true
 
 # Comments
-disqus_shortname: https-hychiang-info # put your disqus shortname
+disqus_shortname: # Disabled to prevent ads from the Disqus comment embed.
 # https://help.disqus.com/en/articles/1717111-what-s-a-shortname
 
 # External sources.
