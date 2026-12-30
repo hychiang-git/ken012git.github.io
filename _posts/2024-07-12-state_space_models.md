@@ -6,15 +6,9 @@ description: State Space Models
 tags: ml paper algorithm SSM
 comments: true
 ---
-<style>
-    #tableOfContents {
-        font-size: 1.6em;
-    }
-</style>
-
-<details style="background-color: #F5F5F5;">
+<details class="blog-toc">
 <summary id="tableOfContents">Table of Contents</summary>
-<ul style="font-size:1.4em">
+<ul>
   <li><a href="#introduction">Introduction</a></li>
   <li><a href="#continuous-state-space-model">Continuous State Space Model</a></li>
   <li><a href="#discretize-continuous-state-space-model">Discretize Continuous State Space Model</a></li>

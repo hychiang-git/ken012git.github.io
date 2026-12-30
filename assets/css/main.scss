@@ -5,11 +5,13 @@
 
 // Dimensions
 $max-content-width: {{ site.max_width }};
+$blog-font-url: "{{ '/assets/fonts/inter/Inter-latin-var.woff2' | relative_url }}";
 
 @import
   "variables",
   "themes",
   "layout",
   "base",
-  "distill"
+  "distill",
+  "blog"
 ;
