@@ -53,7 +53,7 @@ li {
 </div>
 <div class="row mt-3">
     <div class="col-sm-12 mt-3 mt-md-0 offset-0">
-        {% include figure.html path="assets/img/projects/quamba2/Quamba2.png" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/quamba2/quamba2-overview.png" title="example image" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <br>
