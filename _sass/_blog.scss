@@ -237,3 +237,134 @@
     }
   }
 }
+
+// Optional article outline. Normal document flow keeps it usable on small screens.
+.post.blog-post .post-toc {
+  margin: 0 0 1.5rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+
+  summary {
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  nav {
+    margin-top: 0.75rem;
+  }
+
+  ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    margin: 0.25rem 0;
+    padding: 0;
+    font-size: inherit;
+  }
+
+  .post-toc-row {
+    display: flex;
+    align-items: center;
+
+    a {
+      flex: 1;
+      min-width: 0;
+    }
+  }
+
+  .post-toc-toggle {
+    appearance: none;
+    display: grid;
+    place-items: center;
+    flex: 0 0 1.5rem;
+    width: 1.5rem;
+    height: 2rem;
+    padding: 0;
+    border: 0;
+    border-radius: 0.25rem;
+    background: transparent;
+    color: var(--global-text-color);
+    font: inherit;
+    cursor: pointer;
+
+    &[aria-expanded="true"] svg {
+      transform: rotate(90deg);
+    }
+
+    &:hover,
+    &:focus-visible {
+      background: var(--global-code-bg-color);
+      outline: 1px solid var(--global-divider-color);
+    }
+  }
+
+  .post-toc-subsections {
+    margin: 0.25rem 0 0.5rem;
+    padding-left: 0.875rem;
+  }
+
+  .post-toc-subsection {
+    font-size: 0.8125rem;
+  }
+
+  a {
+    display: block;
+    padding: 0.25rem 0.5rem;
+    border-left: 2px solid transparent;
+    color: var(--global-text-color);
+    overflow-wrap: break-word;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      background: var(--global-code-bg-color);
+      text-decoration: none;
+    }
+
+    &[aria-current="location"] {
+      border-left-color: var(--global-theme-color);
+      background: transparent;
+      font-weight: 600;
+    }
+  }
+}
+
+.post.blog-post.has-toc .post-content h2,
+.post.blog-post.has-toc .post-content h3 {
+  scroll-margin-top: 6rem;
+}
+
+@media (min-width: 1280px) {
+  .post.blog-post .post-toc {
+    position: fixed;
+    top: 6.5rem;
+    left: max(1rem, calc(50vw - 40.75rem));
+    width: 14rem;
+    max-height: calc(100vh - 8rem);
+    margin: 0;
+    padding: 0 0.75rem;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    border: 0;
+    border-radius: 0;
+
+    > summary {
+      padding: 0 0.5rem;
+      color: var(--global-text-color-light);
+      font-size: 0.75rem;
+      letter-spacing: 0.05em;
+      list-style: none;
+      text-transform: uppercase;
+
+      &::-webkit-details-marker {
+        display: none;
+      }
+    }
+  }
+}
