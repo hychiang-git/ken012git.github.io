@@ -7,12 +7,6 @@ tags: ml paper llm federated distributed
 comments: true
 ---
 
-<style>  
-li {  
-    font-size: 1.1rem; /* Adjust as needed */  
-}  
-</style>  
-
 # [Minions: Cost-efficient Collaboration Between On-device and Cloud Language Models](https://arxiv.org/abs/2502.15964)  
 > [TL;DR]  
 > MinionS is a collaboration protocol between **local small LMs** and **remote frontier LMs**, significantly reducing cloud inference costs while maintaining near-frontier accuracy by decomposing complex tasks into simpler subtasks executed locally in parallel.
