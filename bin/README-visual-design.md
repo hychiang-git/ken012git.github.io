@@ -19,6 +19,8 @@ No new UI framework or animation library is required.
   shared visual rules; `_sass/_navigation.scss` owns navigation/social/footer.
 - Use content-driven grids for publications, work, and education. Images preserve
   their aspect ratios; organization logos sit on white for original brand colors.
+- Lay out project cards in an equal-height CSS Grid (three/two/one columns).
+  Preserve full descriptions and contain figures in consistent media slots.
 - Keep links clear, focus visible, and navigation and mobile publication controls
   at least 44 CSS pixels tall. Never hide essential text with fixed row heights.
 - Retain the static Hibana poster for reduced motion. Disclosure controls use

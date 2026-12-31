@@ -7,6 +7,7 @@ nav: true
 nav_order: 2
 display_categories: [research]
 horizontal: false
+masonry: false
 ---
 
 <!-- pages/projects.md -->
@@ -27,9 +28,9 @@ horizontal: false
     </div>
   </div>
   {%- else -%}
-  <div class="grid">
+  <div class="project-grid">
     {%- for project in sorted_projects -%}
-      {% include projects.html %}
+      {% include projects.html heading_level=3 %}
     {%- endfor %}
   </div>
   {%- endif -%}
@@ -48,9 +49,9 @@ horizontal: false
     </div>
   </div>
   {%- else -%}
-  <div class="grid">
+  <div class="project-grid">
     {%- for project in sorted_projects -%}
-      {% include projects.html %}
+      {% include projects.html heading_level=2 %}
     {%- endfor %}
   </div>
   {%- endif -%}
