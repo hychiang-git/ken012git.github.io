@@ -55,6 +55,13 @@ a:hover { color: var(--global-hover-color); }
 button, input, select, textarea { font: inherit; }
 a, button { touch-action: manipulation; }
 :focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 4px; }
+// Outrank Bootstrap/MDB's button and link focus resets.
+.publications button:focus-visible,
+.publications a:focus-visible,
+.scholar-publications a:focus-visible {
+  outline: 2px solid var(--global-theme-color);
+  outline-offset: 4px;
+}
 [hidden] { display: none !important; }
 .skip-link {
   position: fixed; top: 0.5rem; left: 0.5rem; z-index: 1100;
