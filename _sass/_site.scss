@@ -80,7 +80,10 @@ body h1, body h2, body h3, body h4, body h5, body h6,
 }
 .home-section { margin-top: var(--site-space-section); }
 .home-section h2 { margin: 0 0 1.5rem; font-size: 1.5rem; font-weight: 600; }
-.about-introduction { margin-top: 2rem; }
+.about-introduction {
+  margin-top: 2rem;
+  p, li { text-align: justify; hyphens: auto; }
+}
 .about-introduction ul, .contributions ul, .misc ul { padding-left: 1.25rem; }
 .about-introduction li, .contributions li, .misc li { margin-bottom: 0.5rem; }
 .section-heading {
