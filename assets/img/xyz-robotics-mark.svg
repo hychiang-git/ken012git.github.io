@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="601.069067 34.014412 32.530811 32.530811" width="64" height="64" role="img" aria-labelledby="title">
+  <title id="title">XYZ Robotics</title>
+  <!-- Source: https://cdn.xyzrobotics.com/release/en-US/resource/9EBD1279-BB25-4996-8052-E3491D76F640/XYZ-Robotics-Inbound-Automation-Solution.pdf; page 1; vector drawing indices 12–14 (zero-based). Native path geometry, transforms and navy fill preserved exactly. Square viewBox adds 10% mark-width padding per side. -->
+  <path transform="matrix(1,0,0,-1,630.889,59.90692)" d="M0 0V-3.53C0-3.708-.191-3.821-.347-3.735L-9.094 1.124C-10.954 2.158-13.192 2.257-15.137 1.393L-26.781-3.781C-26.935-3.85-27.109-3.737-27.109-3.568V-.014C-27.109 .078-27.055 .162-26.971 .199L-15.138 5.459C-13.193 6.323-10.954 6.224-9.094 5.19L-.12 .204C-.046 .163 0 .085 0 0" fill="#040444" />
+  <path transform="matrix(1,0,0,-1,630.889,42.582704)" d="M0 0V-3.553C0-3.646-.054-3.73-.139-3.767L-26.781-15.608C-26.935-15.676-27.109-15.563-27.109-15.394V-11.84C-27.109-11.748-27.055-11.664-26.971-11.627L-.329 .214C-.174 .282 0 .169 0 0" fill="#040444" />
+  <path transform="matrix(1,0,0,-1,630.889,37.084718)" d="M0 0V-3.555C0-3.647-.054-3.731-.139-3.768L-11.972-9.027C-13.917-9.891-16.155-9.792-18.016-8.758L-26.989-3.772C-27.063-3.731-27.109-3.653-27.109-3.568V-.038C-27.109 .141-26.918 .253-26.762 .167L-18.016-4.693C-16.155-5.727-13.917-5.826-11.972-4.961L-.329 .214C-.174 .282 0 .169 0 0" fill="#040444" />
+</svg>
