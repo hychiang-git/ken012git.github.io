@@ -13,6 +13,8 @@ No new UI framework or animation library is required.
   500 for controls, and 600 for headings. Preserve math/code fonts.
 - Keep long-form articles at their existing 47.5rem width. Homepage width follows
   `max_width` in `_config.yml`; headings and sections share a spacing scale.
+- Use a lightly tinted canvas with static mint/blue radial washes. Keep diagrams
+  and logos on their original white surfaces; avoid animated backgrounds.
 - Use `--global-*` semantic colors for both themes. `_sass/_site.scss` owns the
   shared visual rules; `_sass/_navigation.scss` owns navigation/social/footer.
 - Use content-driven grids for publications, work, and education. Images preserve

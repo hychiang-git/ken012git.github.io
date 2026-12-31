@@ -1,6 +1,6 @@
 // Shared visual system. Reuse the existing local font and semantic theme colors.
 :root {
-  --global-bg-color: #ffffff;
+  --global-bg-color: #f8faf9;
   --global-text-color: #202a35;
   --global-text-color-light: #596673;
   --global-theme-color: #176b50;
@@ -10,6 +10,8 @@
   --site-border: var(--global-divider-color);
   --site-surface: #f3f6f5;
   --site-space-section: 3.5rem;
+  --site-glow-mint: #e1eee7;
+  --site-glow-blue: #e8eef8;
 }
 html[data-theme='dark'] {
   --global-bg-color: #171c20;
@@ -21,6 +23,8 @@ html[data-theme='dark'] {
   --global-divider-color: #3b474c;
   --global-card-bg-color: #20282d;
   --site-surface: #222c30;
+  --site-glow-mint: #1c302a;
+  --site-glow-blue: #1d293b;
 }
 body {
   font-family: "Inter Blog", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -28,6 +32,11 @@ body {
   font-weight: 400;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  // Static color washes add depth without motion, extra assets, or busy patterns.
+  background-image:
+    radial-gradient(ellipse 46rem 34rem at 0% 5rem, var(--site-glow-mint), transparent 75%),
+    radial-gradient(ellipse 50rem 38rem at 100% 14rem, var(--site-glow-blue), transparent 75%);
+  background-repeat: no-repeat;
 }
 body.fixed-top-nav { padding-top: 4.5rem; }
 .site-main { padding-top: 3rem; overflow-wrap: anywhere; }
@@ -62,7 +71,7 @@ body h1, body h2, body h3, body h4, body h5, body h6,
 .standard-page article { overflow-wrap: anywhere; }
 .profile-header {
   display: grid; grid-template-columns: minmax(0, 1fr) 10rem; align-items: center; gap: 2.5rem;
-  padding-bottom: 2.5rem; border-bottom: 1px solid var(--site-border);
+  padding-bottom: 2rem; border-bottom: 1px solid var(--site-border);
   h1 { margin: 0 0 0.5rem; font-size: clamp(1.75rem, 4vw, 2.5rem); font-weight: 650; }
   .profile-name { margin: 0 0 1.5rem; color: var(--global-text-color-light); font-size: 1.25rem; }
   .profile-portrait { width: 10rem; height: 10rem; object-fit: cover; border-radius: 0.75rem; }
@@ -71,7 +80,7 @@ body h1, body h2, body h3, body h4, body h5, body h6,
 }
 .home-section { margin-top: var(--site-space-section); }
 .home-section h2 { margin: 0 0 1.5rem; font-size: 1.5rem; font-weight: 600; }
-.about-introduction { max-width: 72ch; margin-top: 2.5rem; }
+.about-introduction { margin-top: 2rem; }
 .about-introduction ul, .contributions ul, .misc ul { padding-left: 1.25rem; }
 .about-introduction li, .contributions li, .misc li { margin-bottom: 0.5rem; }
 .section-heading {
