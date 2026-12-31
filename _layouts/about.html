@@ -23,10 +23,10 @@ layout: default
       <h2 id="about-heading">About me</h2>
       {{ content }}
     </section>
-    {% if page.selected_papers %}{% include selected_papers.html %}{% endif %}
     {% if page.news %}<section class="home-section">{% include news.html %}</section>{% endif %}
     {% if page.work_experience %}{% include work_experience.html %}{% endif %}
     {% if page.education %}<section class="home-section">{% include education.html %}</section>{% endif %}
+    {% if page.selected_papers %}{% include selected_papers.html %}{% endif %}
     {% if page.misc %}{% include misc.html %}{% endif %}
   </article>
 </div>
