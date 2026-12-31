@@ -1,0 +1,21 @@
+- organization: The University of Texas at Austin
+  url: https://www.ece.utexas.edu/
+  logo: UT_logo.webp
+  role: Ph.D. in electrical and computer engineering
+  dates: Sep. 2021 – Feb. 2026
+- organization: National Taiwan University
+  url: https://www.csie.ntu.edu.tw/
+  logo: NTU_logo.webp
+  role: M.S. in computer science
+  dates: Sep. 2016 – Sep. 2018
+- organization: ETH Zürich
+  url: https://inf.ethz.ch/
+  logo: ETHZ_logo.webp
+  role: Exchange student
+  dates: Jan. 2015 – Sep. 2015
+- organization: National Yang Ming Chiao Tung University
+  url: https://www.cs.nycu.edu.tw/
+  logo: NYCU_logo.webp
+  note: National Chiao Tung University
+  role: B.S. in computer science
+  dates: Sep. 2011 – Sep. 2015

@@ -1,58 +1,32 @@
 ---
 layout: default
 ---
-
-<!-- about.html -->
-      <div class="post">
-        <header class="post-header">
-          <div class="clearfix">
-            <img align="right" src="{{ page.profile.image | prepend: '/assets/img/' | relative_url }}" style="border:16px solid white; margin-top: -10px; margin-left: -20px;max-width:35%; max-height:300px;">   
-            <p class="desc">
-              <h1>
-                <span>{{ site.first_name }}</span> {{ site.middle_name }} {{ site.last_name }}
-                <br>
-                <span>{{ site.chinese_name }}</span>
-              </h1>
-              <p class="desc">{{ page.subtitle }}</p>
-              <div class="social">
-                <div class="contact-icons">
-                  {% include social.html %}
-                </div>
-                <div class="contact-note">{{ site.contact_note }}</div>
-              </div>
-            </p>
-          </div>
-        </header>
-
-        <article>
-          <h2>About me</h2>
-          <div class="clearfix">
-            {{ content }}
-          </div>
-          <br>
-          {% if page.news -%}
-          <!-- News -->
-          {%- include news.html %}
-          {%- endif %}
-          <br>
-          {% if page.work_experience -%}
-          <!-- Work experience -->
-          {%- include work_experience.html %}
-          {%- endif %}
-          <br>
-          {% if page.education -%}
-          <!-- education -->
-          {%- include education.html %}
-          {%- endif %}
-          {% if page.selected_papers -%}
-            <!-- Selected papers -->
-            {%- include selected_papers.html %}
-          {%- endif %}
-          <br>
-          {% if page.misc -%}
-          <!-- misc -->
-          {%- include misc.html %}
-          {%- endif %}
-        </article>
-
+<div class="post about-page">
+  <header class="profile-header">
+    <div class="profile-intro">
+      <h1>{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}</h1>
+      <p class="profile-name" lang="zh-Hant">{{ site.chinese_name }}</p>
+      {% if page.subtitle %}<p class="profile-subtitle">{{ page.subtitle }}</p>{% endif %}
+      {% if page.social %}
+      <div class="social">
+        <div class="contact-icons">{% include social.html %}</div>
+        {% if site.contact_note %}<p class="contact-note">{{ site.contact_note }}</p>{% endif %}
+      </div>
+      {% endif %}
+    </div>
+    {% if page.profile.image %}
+    <img class="profile-portrait" src="{{ page.profile.image | prepend: '/assets/img/' | relative_url }}" alt="Portrait of {{ site.first_name }} {{ site.last_name }}" width="180" height="180" fetchpriority="high">
+    {% endif %}
+  </header>
+  <article>
+    <section class="home-section about-introduction" aria-labelledby="about-heading">
+      <h2 id="about-heading">About me</h2>
+      {{ content }}
+    </section>
+    {% if page.news %}<section class="home-section">{% include news.html %}</section>{% endif %}
+    {% if page.work_experience %}{% include work_experience.html %}{% endif %}
+    {% if page.education %}<section class="home-section">{% include education.html %}</section>{% endif %}
+    {% if page.selected_papers %}{% include selected_papers.html %}{% endif %}
+    {% if page.misc %}{% include misc.html %}{% endif %}
+  </article>
 </div>

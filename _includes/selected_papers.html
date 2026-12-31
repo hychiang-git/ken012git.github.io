@@ -1,5 +1,8 @@
-
-          <div class="publications">
-            <h2>Selected publications</h2> <p style="font-size:18px">* Equal contribution</p>
-            {% bibliography -f papers -q @*[selected=true]* %}
-          </div>
+<section class="home-section publications" aria-labelledby="selected-heading">
+  <div class="section-heading">
+    <h2 id="selected-heading">Selected publications</h2>
+    <a href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">&rarr;</span></a>
+  </div>
+  <p class="section-note">* Equal contribution</p>
+  {% bibliography -f papers -q @*[selected=true]* %}
+</section>
