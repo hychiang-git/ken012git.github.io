@@ -6,6 +6,8 @@ on:
       - master
       - main
   workflow_dispatch:
+  schedule:
+    - cron: '23 9 * * *'
 
 permissions:
   contents: write
@@ -22,6 +24,21 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
+      - name: Restore Google Scholar publication cache
+        uses: actions/cache@v5
+        with:
+          path: ${{ runner.temp }}/scholar-publications
+          key: ${{ runner.os }}-scholar-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            ${{ runner.os }}-scholar-
+      - name: Refresh Google Scholar publications
+        run: |
+          mkdir -p "$RUNNER_TEMP/scholar-publications"
+          if [ ! -s "$RUNNER_TEMP/scholar-publications/publications.json" ]; then
+            cp _data/scholar_publications.json "$RUNNER_TEMP/scholar-publications/publications.json"
+          fi
+          python3 bin/sync_scholar_publications.py --output "$RUNNER_TEMP/scholar-publications/publications.json"
+          cp "$RUNNER_TEMP/scholar-publications/publications.json" _data/scholar_publications.json
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
@@ -44,4 +61,11 @@ jobs:
           git config --global user.name "GitHub Action"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
       - name: Deploy website
-        run: bash bin/deploy --verbose --src "$GITHUB_REF_NAME" --deploy gh-pages <<< 'y'
+        run: |
+          # The deploy script requires a clean tree. This commit stays in the runner;
+          # only the generated gh-pages branch is pushed.
+          git add _data/scholar_publications.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh Google Scholar publications"
+          fi
+          bash bin/deploy --verbose --src "$GITHUB_REF_NAME" --deploy gh-pages <<< 'y'

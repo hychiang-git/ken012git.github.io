@@ -179,6 +179,7 @@ kramdown:
 include: ['_pages']
 exclude:
   - bin
+  - tests
   - Gemfile
   - Gemfile.lock
   - vendor

@@ -5,11 +5,20 @@
         <div class="col-sm-6 preview">
           <a href="{{entry.pdf}}">
           {%- if entry.preview -%}
+            {% if entry.preview_static %}
+            <picture>
+              {% if entry.preview_static contains '://' %}
+              <source media="(prefers-reduced-motion: reduce)" srcset="{{ entry.preview_static }}">
+              {% else %}
+              <source media="(prefers-reduced-motion: reduce)" srcset="{{ entry.preview_static | prepend: '/assets/img/publication_preview/' | relative_url }}">
+              {% endif %}
+            {% endif %}
             {% if entry.preview contains '://' -%}
             <img class="preview z-depth-1 rounded" src="{{ entry.preview }}">
             {%- else -%}
             <img class="preview z-depth-1 rounded" src="{{ entry.preview | prepend: '/assets/img/publication_preview/' | relative_url }}">
             {%- endif -%}
+            {% if entry.preview_static %}</picture>{% endif %}
           {%- endif -%}
           </a>
         </div>
