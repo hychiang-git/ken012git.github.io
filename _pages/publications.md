@@ -8,7 +8,14 @@ nav_order: 1
 ---
 
 <div class="scholar-publications">
-  {% assign publication_years = site.data.scholar_publications.publications | group_by: "year" %}
+  {% assign visible_publications = "" | split: "" %}
+  {% for paper in site.data.scholar_publications.publications %}
+    {% assign citation_id = paper.url | split: "citation_for_view=" | last | split: "&" | first | url_decode %}
+    {% unless site.data.publication_exclusions contains citation_id %}
+      {% assign visible_publications = visible_publications | push: paper %}
+    {% endunless %}
+  {% endfor %}
+  {% assign publication_years = visible_publications | group_by: "year" %}
   {% for year in publication_years %}
     <h2>{% if year.name == "0" %}Undated{% else %}{{ year.name }}{% endif %}</h2>
     <ul>
