@@ -38,9 +38,9 @@ misc: true # includes a list of miscellaneous
 ---
 
 Hung-Yueh is a Senior Deep Learning Software Engineer on the Inference and Model Optimization team at NVIDIA. Prior to joining NVIDIA, he obtained his Ph.D. degree at The University of Texas at Austin (UT), advised by [Prof. Diana Marculescu](https://users.ece.utexas.edu/~dianam/). He completed his M.S. degree from National Taiwan University (NTU) and a B.S. degree at National Yang Ming Chiao Tung University.
-<br>
-<p style="margin-bottom: 0;">I’m interested in building efficient agentic AI systems <b><i>for everyone on every device</i></b>. My research interests include:</p>
-<ul style="margin-top: 0;">
+
+<p>I’m interested in building efficient agentic AI systems <b><i>for everyone on every device</i></b>. My research interests include:</p>
+<ul>
   <li><b>Quantization and compression:</b> Weight and KV-cache compression with new floating types for faster inference</li>
   <li><b>Efficient agentic system design:</b> Lightweight architectures and scheduling strategies for multi-step reasoning agents</li>
   <li><b>On-device agentic systems:</b> Deploying capable AI agents on resource-constrained edge devices</li>

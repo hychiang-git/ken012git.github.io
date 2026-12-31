@@ -1,9 +1,21 @@
-$(document).ready(function() {
-    $('a.abstract').click(function() {
-        $(this).parent().parent().find(".abstract.hidden").toggleClass('open');
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".publication-toggle").forEach(function (button) {
+    button.addEventListener("click", function () {
+      const panel = document.getElementById(button.getAttribute("aria-controls"));
+      if (!panel) return;
+      const expanded = button.getAttribute("aria-expanded") !== "true";
+      button.setAttribute("aria-expanded", String(expanded));
+      panel.hidden = !expanded;
     });
-    $('a.bibtex').click(function() {
-        $(this).parent().parent().find(".bibtex.hidden").toggleClass('open');
+  });
+  document.querySelectorAll("button.more-authors").forEach(function (button) {
+    button.addEventListener("click", function () {
+      const expanded = button.getAttribute("aria-expanded") !== "true";
+      button.setAttribute("aria-expanded", String(expanded));
+      button.textContent = expanded ? button.dataset.expanded : button.dataset.collapsed;
     });
-    $('a').removeClass('waves-effect waves-light');
+  });
+  document.querySelectorAll("a.waves-effect, a.waves-light").forEach(function (link) {
+    link.classList.remove("waves-effect", "waves-light");
+  });
 });

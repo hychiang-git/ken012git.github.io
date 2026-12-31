@@ -1,0 +1,32 @@
+- organization: NVIDIA
+  url: https://www.nvidia.com/
+  logo: nvidia_logo.png
+  role: Senior Deep Learning Software Engineer
+  dates: Apr. 2026 – Present
+  focus: Inference and model optimization
+- organization: Eigen AI
+  url: https://www.eigenai.com/
+  logo: eigenai_logo.png
+  note: Now Nebius
+  note_url: https://www.bloomberg.com/news/articles/2026-05-01/nebius-agrees-to-buy-startup-that-makes-ai-run-faster-cheaper?embedded-checkout=true
+  role: Research Intern
+  dates: Dec. 2025 – Feb. 2026
+  focus: NVFP4 quantization and serving for large language models
+- organization: Rivian
+  url: https://rivian.com/
+  logo: rivian_logo.png
+  role: Software Engineering Intern (Deep Learning)
+  dates: May 2023 – Aug. 2023
+  focus: Neural architecture search for object detection
+- organization: Amazon
+  url: https://www.amazon.jobs/en/job_categories/research-science
+  logo: amazon_logo.png
+  role: Research Scientist Intern
+  dates: May 2022 – Nov. 2022
+  focus: Image synthesis and generation for shoe virtual try-on
+- organization: XYZ Robotics
+  url: https://www.xyzrobotics.com/
+  logo: xyz_robotics.png
+  role: Deep Learning Engineer
+  dates: Jun. 2019 – May 2021
+  focus: Image segmentation and object detection for logistics robots
