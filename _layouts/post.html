@@ -13,7 +13,7 @@ layout: default
 </style>
 {% endif %}
 
-<div class="post">
+<div class="post blog-post{% if page.toc %} has-toc{% endif %}">
 
   <header class="post-header">
     <h1 class="post-title">{{ page.title }}</h1>
@@ -39,9 +39,22 @@ layout: default
     </p>
   </header>
 
+  {% if page.toc %}
+  <details class="post-toc" hidden>
+    <summary>Contents</summary>
+    <nav aria-label="Table of contents">
+      <ol class="post-toc-list"></ol>
+    </nav>
+  </details>
+  {% endif %}
+
   <article class="post-content">
     {{ content }}
   </article>
+
+  {% if page.toc %}
+  <script defer src="{{ '/assets/js/blog-toc.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+  {% endif %}
 
   {%- if site.disqus_shortname and page.comments -%}
     <div id="disqus_thread" style="max-width: {{ site.max_width }}; margin: 0 auto"></div>
